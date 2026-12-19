@@ -56,8 +56,33 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
-    id: "backrooms-magazine",
+    id: "compilot-ia",
     num: "03",
+    category: "web",
+    categoryLabel: "Produit Web & IA Métier",
+    title: "ComPilot — Copilote IA d'Audit & Livrables Com",
+    year: "2026",
+    role: "Conception Produit, Développement Full Stack React/TypeScript & IA Multimodale",
+    summary:
+      "Application web déployée sur Netlify qui audite visuellement et méthodologiquement les bilans et plans de communication PDF, génère les tableaux de collecte/budget Excel et édite de nouvelles slides 16:9 exportables en PowerPoint (.pptx) ou PDF fusionné.",
+    highlights: [
+      "Audit multimodal page par page : analyse simultanée du fond méthodologique (KPIs, plan média, budget N+1) et des défauts visuels (chevauchements, hiérarchie) via fonctions serverless background Netlify (15 min) et stockage Netlify Blobs.",
+      "Interface synchronisée côte-à-côte : synthèse exécutive, 3 priorités n° 1 cliquables, plan de collecte « Quoi demander à qui » avec rédaction de mail en 1 clic et chat IA contextuel.",
+      "Éditeur WYSIWYG de slides 16:9 : détection automatique de la couleur dominante du PDF, rédaction assistée applicable en 1 clic et choix précis de la position d'insertion dans le rail de miniatures.",
+      "Triple export natif 100 % côté client : slides éditables PowerPoint (.pptx via pptxgenjs avec vrais tableaux natifs), PDF complet fusionné (.pdf via pdf-lib) et classeur Excel 4 onglets (.xlsx)."
+    ],
+    tools: ["React", "TypeScript", "Vite", "Netlify Functions", "IA Multimodale", "pptxgenjs / pdf-lib / ExcelJS"],
+    deliverables: ["Audit PDF multimodal", "Éditeur slides 16:9 + .pptx / .pdf", "Export Excel 4 onglets"],
+    coverImage: "assets/compilot_demo_workspace.png",
+    gallery: [
+      { src: "assets/compilot_demo_workspace.png", caption: "Vue synchronisée — Audit multimodal page par page, détection de défaut visuel et rail de miniatures (jeu de données fictif)" },
+      { src: "assets/compilot_demo_synthese.png", caption: "Synthèse exécutive — 3 priorités n° 1, plan de collecte « Quoi demander à qui » et exports natifs (.pptx / .pdf / .xlsx)" },
+      { src: "assets/compilot_demo_slide_export.png", caption: "Rendu 16:9 d'une slide générée — Charte auto-détectée (#1c4c5c) et tableau natif exporté en PowerPoint et PDF fusionné" }
+    ]
+  },
+  {
+    id: "backrooms-magazine",
+    num: "04",
     category: "edition",
     categoryLabel: "Édition & PAO",
     title: "Les Backrooms — Magazine Éditorial",
@@ -87,7 +112,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: "archico-pompidou",
-    num: "04",
+    num: "05",
     category: "edition",
     categoryLabel: "Édition & Signalétique",
     title: "Archi&Co N°12 & Exposition Matisse (Pompidou)",
@@ -113,7 +138,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: "mosaique-creations",
-    num: "05",
+    num: "06",
     category: "edition",
     categoryLabel: "Studio, Mockups & Concours",
     title: "Agence Mosaïque, Campagnes & Concours Créa",
@@ -141,7 +166,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: "agent-cedric",
-    num: "06",
+    num: "07",
     category: "web",
     categoryLabel: "Web, Python & Automatisation IA",
     title: "AgentCedric & Modèle IA Entraîné (Colab / Qwen)",
@@ -170,7 +195,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: "go-easy-ux",
-    num: "07",
+    num: "08",
     category: "web",
     categoryLabel: "UX/UI, E-commerce & CRM",
     title: "UI Mobile, Go Easy & Conseil Web / CRM",
@@ -181,7 +206,7 @@ window.PORTFOLIO_PROJECTS = [
     highlights: [
       "Application mobile complète (« Votez. Simplement / L'espace des possibles ») : maquettage des écrans iOS/Android, système de composants, boutons et parcours sondage.",
       "Refonte e-commerce chez Go Easy : ergonomie UX, lisibilité produit, référencement naturel SEO, maquettes Figma et packagings.",
-      "Création de sites web responsive from scratch (HTML/CSS/WordPress) et structuration CRM pour des clients en auto-entrepreneur."
+      "Création de sites web responsive from scratch (HTML/CSS/WordPress) et structuration CRM pour des PME (2019–2020)."
     ],
     tools: ["Figma", "WordPress", "HTML / CSS", "CRM & SEO"],
     deliverables: ["Maquettes écrans App Mobile", "Refonte e-commerce & SEO", "Sites responsive & CRM"],
