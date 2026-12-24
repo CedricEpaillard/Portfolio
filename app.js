@@ -370,10 +370,10 @@
 
     const customTestCard = `
       <article class="media-card atelier-cta-card reveal in-view">
-        <span class="eyebrow" style="margin-bottom:0.4rem;">Sur mesure · Visuel &amp; Vidéo</span>
-        <h3>Une proposition créative sur votre sujet ?</h3>
+        <span class="eyebrow" style="margin-bottom:0.4rem;">Cas pratique · Recrutement (0 €)</span>
+        <h3>Besoin d'évaluer mon profil sur un cas concret ?</h3>
         <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-top:0.6rem;">
-          <a href="#contact" class="btn btn-primary">Demander un test créatif</a>
+          <a href="#contact" class="btn btn-primary">Proposer un test d'entretien (0 €)</a>
           <a href="https://www.calameo.com/read/00761721382a6f4dbdc6d" target="_blank" rel="noopener" class="btn">Feuilleter « Les Backrooms » (12 pages) ↗</a>
         </div>
       </article>`;

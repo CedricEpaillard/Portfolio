@@ -78,6 +78,9 @@ window.PORTFOLIO_PROJECTS = [
       { src: "assets/compilot_demo_workspace.png", caption: "Vue synchronisée — Audit multimodal page par page, détection de défaut visuel et rail de miniatures (jeu de données fictif)" },
       { src: "assets/compilot_demo_synthese.png", caption: "Synthèse exécutive — 3 priorités n° 1, plan de collecte « Quoi demander à qui » et exports natifs (.pptx / .pdf / .xlsx)" },
       { src: "assets/compilot_demo_slide_export.png", caption: "Rendu 16:9 d'une slide générée — Charte auto-détectée (#1c4c5c) et tableau natif exporté en PowerPoint et PDF fusionné" }
+    ],
+    links: [
+      { label: "Tester la démo interactive (0 €)", url: "https://compilot-com.netlify.app/?demo=1", primary: true }
     ]
   },
   {
@@ -171,17 +174,17 @@ window.PORTFOLIO_PROJECTS = [
     categoryLabel: "Web, Python & Automatisation IA",
     title: "AgentCedric & Modèle IA Entraîné (Colab / Qwen)",
     year: "2025 – 2026",
-    role: "Développement Full Stack, Prospection Automatisée & Fine-Tuning IA",
+    role: "Product Ops, Développement Python & Veille Emploi, Audit Web et Candidatures Automatisées",
     summary:
-      "Outil complet de prospection et d'audit automatisé (API INSEE autour de Lodève, analyse de site web & réseaux sociaux, rédaction et génération de dossiers PDF A4), couplé à l'entraînement sur Colab d'un modèle Qwen2.5-Coder-14B spécialisé.",
+      "Application complète de recherche d'emploi salariée (Product Ops / Python / IA / Playwright) : veille multi-sources d'offres CDI/CDD, audit web & réseaux sociaux d'entreprises cibles, adaptation de dossiers et CV PDF A4 sur mesure et suivi Gmail/entretiens, couplée à l'entraînement sur Colab d'un modèle Qwen2.5-Coder-14B spécialisé.",
     highlights: [
-      "Bénéfice métier (AgentCedric) : repérage automatique d'entreprises locales via l'API INSEE, audit multi-pages de leur présence web/sociale, génération de dossiers et CV PDF A4 via Playwright et suivi Gmail.",
+      "Bénéfice métier (AgentCedric) : veille d'offres salariées (CDI/CDD local & Full Remote), repérage d'organisations via l'API INSEE, audit multi-pages de présence web/sociale, génération de dossiers et CV PDF A4 via Playwright et suivi de candidatures & entretiens.",
       "Distillation & RL (Google Colab A100) : entraînement GRPO sur 1 000 questions/étapes guidé par un modèle tuteur (27B/32B) pour spécialiser un Qwen2.5-Coder-14B (raisonnement compressé [LATENT], appel d'outils [SKILL], bilingue FR/EN).",
       "Benchmarks vérifiés EvalPlus (HumanEval Pass@1 : 86,59 %, HumanEval+ Pass@1 : 82,32 %), quantification GGUF Q4_K_M pour Ollama et publication publique sur Hugging Face.",
       "Ecceite (Google Colab) : pipeline éditorial automatisé reliant Google Sheets, Google Custom Search API et Gemini."
     ],
     tools: ["Python", "Streamlit", "Playwright", "Google Colab A100", "Ollama / GGUF", "Gemini / Groq"],
-    deliverables: ["Prospection & Audit Auto", "Modèle 14B (86,59 % HumanEval)", "Interface Streamlit + PDF A4"],
+    deliverables: ["Veille Emploi & Audit Web", "Modèle 14B (86,59 % HumanEval)", "Interface Streamlit + PDF A4"],
     coverImage: "assets/schema_qwen_distillation.png",
     gallery: [
       { src: "assets/schema_qwen_distillation.png", caption: "Architecture d'entraînement GRPO : Tuteur 27B/32B -> 1 000 questions -> Qwen2.5-Coder-14B (86,59 % HumanEval)" },
@@ -200,13 +203,13 @@ window.PORTFOLIO_PROJECTS = [
     categoryLabel: "UX/UI, E-commerce & CRM",
     title: "UI Mobile, Go Easy & Conseil Web / CRM",
     year: "2019 – 2024",
-    role: "Designer UI, Assistant E-commerce & Consultant Web/CRM",
+    role: "Designer UI, Assistant E-commerce & Ancien consultant Web/CRM (activité clôturée)",
     summary:
       "Conception complète d'application mobile (maquettes d'écrans UX/UI et parcours utilisateur), refonte e-commerce SEO/Figma chez Go Easy et déploiement de sites vitrines & outils CRM.",
     highlights: [
       "Application mobile complète (« Votez. Simplement / L'espace des possibles ») : maquettage des écrans iOS/Android, système de composants, boutons et parcours sondage.",
       "Refonte e-commerce chez Go Easy : ergonomie UX, lisibilité produit, référencement naturel SEO, maquettes Figma et packagings.",
-      "Création de sites web responsive from scratch (HTML/CSS/WordPress) et structuration CRM pour des PME (2019–2020)."
+      "Création de sites web responsive from scratch (HTML/CSS/WordPress) et structuration CRM pour des PME (2019–2020, activité clôturée)."
     ],
     tools: ["Figma", "WordPress", "HTML / CSS", "CRM & SEO"],
     deliverables: ["Maquettes écrans App Mobile", "Refonte e-commerce & SEO", "Sites responsive & CRM"],
